@@ -44,7 +44,7 @@ export default function Skills() {
               {g.items.map((it) => (
                 <li
                   key={it}
-                  className="text-xs sm:text-sm bg-mist/5 border border-mist/10 rounded-full px-3 py-1.5 text-mist/80"
+                  className="text-xs sm:text-sm bg-mist/5 border border-mist/10 rounded-full px-3 py-1.5 text-mist/80 font-['Syne']"
                 >
                   {it}
                 </li>

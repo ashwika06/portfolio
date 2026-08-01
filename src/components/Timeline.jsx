@@ -80,7 +80,7 @@ export default function Timeline() {
                   </span>
                 </div>
                 <h3 className="font-display text-lg text-mist mb-1.5">{e.title}</h3>
-                <p className="text-sm text-mist/65 leading-relaxed">{e.desc}</p>
+                <p className="text-sm text-mist/65 leading-relaxed font-['Syne']">{e.desc}</p>
               </div>
             </motion.div>
           ))}

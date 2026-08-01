@@ -36,7 +36,7 @@ export default function Projects() {
           >
             <div className="h-1 w-10 rounded-full bg-gradient-to-r from-flare to-gold mb-6 group-hover:w-16 transition-all duration-300" />
             <h3 className="font-display text-2xl text-mist mb-3">{p.name}</h3>
-            <p className="text-sm text-mist/70 leading-relaxed flex-1">{p.desc}</p>
+            <p className="text-sm text-mist/70 leading-relaxed flex-1 font-['Syne']">{p.desc}</p>
             <div className="mt-6 flex flex-wrap gap-2">
               {p.tags.map((t) => (
                 <span
