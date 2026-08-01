@@ -16,13 +16,13 @@ export default function About() {
           
           <div className="lg:w-2/3 space-y-6 text-lg sm:text-xl leading-relaxed text-gray-300 font-['Syne']">
             <p>
-              I'm still early in my software engineering journey, but I've already discovered that I love building things people can actually interact with. For me, the best way to learn isn't just reading documentation—it's jumping in, breaking things, and figuring out how to fix them. I enjoy the challenge of taking a complex idea and trying to turn it into an interface that just makes sense, even if it takes a lot of trial and error to get there.
+              I'm still early in my software engineering journey, but I've already discovered that I love building things people can actually interact with. For me, the best way to learn isn't just reading documentation, it's jumping in, breaking things, and figuring out how to fix them. I enjoy the challenge of taking an idea and trying to turn it into an interface that just makes sense, even if it takes a lot of trial and error to get there.
             </p>
             <p>
-              I'm an Information Technology undergraduate at <span className="text-purple-400 font-medium">Vellore Institute of Technology</span> (proudly keeping up an <span className="text-orange-400 font-medium">8.51 CGPA</span>!). When I'm not studying for lectures or working on class projects, I'm usually experimenting with web development. I spend most of my free time messing around with React, Node.js, and MongoDB, trying to find that perfect balance between how a site looks on the outside and how the data connects on the inside.
+              I'm an Information Technology undergraduate at <span className="text-purple-400 font-medium">Vellore Institute of Technology</span>, keeping up an <span className="text-orange-400 font-medium">8.51 CGPA</span>!. When I'm not studying for lectures or working on class projects, I'm usually experimenting with web development. I spend most of my free time messing around with React, Node.js, and MongoDB, trying to find that perfect balance between how a site looks on the outside and how the data connects on the inside.
             </p>
             <p>
-              Every project I take on is an excuse to learn something new. Whether I'm trying to figure out how to track macros offline, building a calculator app to help my classmates track their academic progress, or surviving a sleepless hackathon to deliver a working prototype by morning, I treat every build as a stepping stone. 
+              Every project I take on is an excuse to learn something new. Whether I'm trying to figure out how to track macros offline, building a calculator app to help my friends track their academic progress, or surviving a sleepless hackathon to deliver a working prototype by morning, I treat every build as a stepping stone. 
             </p>
             <p>
               Right now, my biggest goal is simply to absorb as much as I can. I'm excited to keep growing as a developer, dive into new tools, and eventually collaborate with people who can teach me how to write cleaner, better code. I'm just getting started, and I can't wait to see what I get to build next.
