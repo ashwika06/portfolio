@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  cursor: none;
+}
+
+@media (max-width: 768px), (hover: none) {
+  * {
+    cursor: auto;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0d0518;
+  color: #f4eefb;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(246, 196, 83, 0.35);
+  color: #fff;
+}
+
+/* ---------- Aurora background ---------- */
+.aurora-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #0d0518;
+}
+
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  will-change: transform;
+  mix-blend-mode: screen;
+  opacity: 0.75;
+}
+
+@keyframes drift-a {
+  0% { transform: translate(-10%, -10%) scale(1); }
+  33% { transform: translate(20%, 10%) scale(1.15); }
+  66% { transform: translate(5%, 25%) scale(0.95); }
+  100% { transform: translate(-10%, -10%) scale(1); }
+}
+@keyframes drift-b {
+  0% { transform: translate(10%, 15%) scale(1); }
+  40% { transform: translate(-15%, -5%) scale(1.2); }
+  75% { transform: translate(-5%, 20%) scale(0.9); }
+  100% { transform: translate(10%, 15%) scale(1); }
+}
+@keyframes drift-c {
+  0% { transform: translate(0%, 0%) scale(1); }
+  50% { transform: translate(-20%, 15%) scale(1.1); }
+  100% { transform: translate(0%, 0%) scale(1); }
+}
+
+.aurora-a { animation: drift-a 34s ease-in-out infinite; }
+.aurora-b { animation: drift-b 41s ease-in-out infinite; }
+.aurora-c { animation: drift-c 28s ease-in-out infinite; }
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Glass utilities ---------- */
+.glass {
+  background: rgba(13, 5, 24, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(244, 238, 251, 0.1);
+}
+
+.glass-strong {
+  background: rgba(13, 5, 24, 0.6);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(244, 238, 251, 0.12);
+}
+
+.content-scrim {
+  position: relative;
+  z-index: 2;
+  background: rgba(10, 4, 20, 0.38);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+@media (max-width: 768px) {
+  .aurora-blob { filter: blur(60px); }
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0d0518; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d9436a, #ff8a3d);
+  border-radius: 999px;
+}
