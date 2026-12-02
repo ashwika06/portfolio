@@ -3,19 +3,24 @@ import SectionHeading from './SectionHeading.jsx'
 
 const projects = [
   {
-    name: 'Morsel',
-    desc: 'Architected a full-stack macro tracking app with RESTful APIs, an offline-first Guest Mode, and interactive dashboards.',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'REST API'],
+    name: 'Naviraa Studio',
+    desc: 'Built a full-stack website for a Bengaluru podcast and video studio with slot-based booking, an admin dashboard, and an AI chat assistant.',
+    tags: ['Next.js', 'React', 'Supabase', 'PostgreSQL', 'Vercel'],
+  },
+  {
+    name: 'MacroTracker',
+    desc: 'Architected a full-stack macro tracking app with RESTful APIs, secure authentication, an offline-first Guest Mode, and Chart.js analytics dashboards.',
+    tags: ['Node.js', 'Express', 'MongoDB Atlas', 'Chart.js'],
   },
   {
     name: 'Scientific Pranayama Tracker',
     desc: 'A Progressive Web Application featuring breathing session timers and visual progress tracking.',
-    tags: ['PWA', 'JavaScript', 'CSS3'],
+    tags: ['PWA', 'Node.js', 'MongoDB Atlas', 'JWT', 'Netlify'],
   },
   {
     name: 'Cinevia',
     desc: 'Designed a responsive full-stack movie matching app with multi-screen workflows and cloud deployment pipelines.',
-    tags: ['React', 'Node.js', 'MongoDB', 'Vercel'],
+    tags: ['React', 'Node.js', 'Express', 'Vercel', 'Render'],
   },
 ]
 

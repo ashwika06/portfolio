@@ -11,7 +11,7 @@ const events = [
   {
     year: '2024',
     tag: 'Education',
-    title: 'Class XII — Accord School',
+    title: 'Class XII — Accord Senior Secondary School',
     desc: 'Scored 83.2%.',
   },
   {
@@ -43,6 +43,24 @@ const events = [
     tag: 'Certification',
     title: 'Advanced Generative AI Certification',
     desc: 'IBM SkillsBuild.',
+  },
+  {
+    year: '2026',
+    tag: 'Hackathon',
+    title: 'WINS-AID Hackathon — 2nd Place',
+    desc: 'Secured 2nd place at the WINS-AID Hackathon.',
+  },
+  {
+    year: 'Aug 1, 2026',
+    tag: 'Project',
+    title: 'Cinevia',
+    desc: 'Built a responsive movie matching web app with Welcome, Lobby, and Dashboard screens, deployed on Vercel and Render.',
+  },
+  {
+    year: 'Nov 2026',
+    tag: 'Project',
+    title: 'Naviraa Studio',
+    desc: 'Built the website for a Bengaluru podcast and video studio: slot booking, admin dashboard, and an AI chat assistant on Next.js and Supabase.',
   },
 ]
 

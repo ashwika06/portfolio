@@ -3,14 +3,43 @@ import { motion } from 'framer-motion'
 import SectionHeading from './SectionHeading.jsx'
 
 const EMAIL = 'ashwikagarla06@gmail.com'
+// Free key from https://web3forms.com, set as VITE_WEB3FORMS_KEY in .env.local and on Vercel.
+const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' })
+  const [status, setStatus] = useState('idle') // idle | sending | sent | error
 
   const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value })
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
+    if (WEB3FORMS_KEY) {
+      setStatus('sending')
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_KEY,
+            subject: `Portfolio inquiry from ${form.name || 'a visitor'}`,
+            from_name: 'Portfolio contact form',
+            name: form.name,
+            email: form.email,
+            replyto: form.email,
+            message: form.message,
+          }),
+        })
+        const data = await res.json()
+        if (!data.success) throw new Error(data.message)
+        setStatus('sent')
+        setForm({ name: '', email: '', message: '' })
+      } catch {
+        setStatus('error')
+      }
+      return
+    }
+    // No key configured: fall back to opening the visitor's mail app.
     const subject = encodeURIComponent(`Portfolio inquiry from ${form.name || 'a visitor'}`)
     const body = encodeURIComponent(
       `${form.message}\n\n— ${form.name}\n${form.email}`
@@ -68,11 +97,18 @@ export default function Contact() {
         </div>
         <motion.button
           type="submit"
+          disabled={status === 'sending'}
           whileHover={{ y: -3, boxShadow: '0 12px 30px rgba(255,138,61,0.25)' }}
           whileTap={{ scale: 0.97 }}
           className="cursor-pointer mt-2 glass rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide text-mist self-start"
         >
-          Send Message
+          {status === 'sending'
+            ? 'Sending…'
+            : status === 'sent'
+              ? 'Message sent ✓'
+              : status === 'error'
+                ? 'Failed, try again'
+                : 'Send Message'}
         </motion.button>
       </motion.form>
     </section>

@@ -3,12 +3,16 @@ import SectionHeading from './SectionHeading.jsx'
 
 const groups = [
   { title: 'Languages', items: ['Python', 'JavaScript (ES6+)', 'SQL'] },
-  { title: 'Frontend', items: ['HTML5', 'CSS3', 'Bootstrap', 'React.js'] },
+  { title: 'Frontend', items: ['HTML5', 'CSS3', 'Bootstrap', 'React.js', 'Next.js'] },
   { title: 'Backend', items: ['Node.js', 'Express.js'] },
-  { title: 'Databases', items: ['MongoDB Atlas', 'MySQL', 'SQL*Plus'] },
+  { title: 'Databases', items: ['MongoDB Atlas', 'MySQL', 'Supabase (PostgreSQL)', 'SQL*Plus'] },
   {
     title: 'Cloud & Tools',
-    items: ['Netlify', 'Vercel', 'Render', 'Git', 'GitHub', 'Postman', 'Figma', 'Chrome DevTools'],
+    items: ['Netlify', 'Vercel', 'Render', 'Git', 'GitHub', 'VS Code', 'Postman', 'Figma', 'Chrome DevTools'],
+  },
+  {
+    title: 'Core Concepts',
+    items: ['Data Structures & Algorithms', 'DBMS', 'REST APIs', 'JWT Authentication', 'Responsive Web Design'],
   },
 ]
 
